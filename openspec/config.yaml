@@ -1,0 +1,31 @@
+schema: spec-driven
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+context: |
+  Tech stack: Java 17 (language level), Spring Boot 4, Maven, Spring Data JPA, Flyway, MySQL 8 (single database).
+  Domain: e-commerce order processing backend.
+  Conventions: constructor injection, records for DTOs, Spring profiles local/prod/test,
+  tests with JUnit 5 and Mockito (unit and @WebMvcTest only; no Docker), no secrets committed (use environment variables).
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing
